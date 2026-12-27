@@ -159,6 +159,10 @@ footer .fsocial svg{width:16px;height:16px}
   .hero{grid-template-columns:1fr;gap:30px;padding:50px 0 44px}
   .hero-logo{max-width:430px;margin:0 auto;width:100%}
 }
+@media(max-width:520px){
+  .hero .cta{flex-direction:column}
+  .hero .cta .btn{width:100%}
+}
 @media(max-width:800px){
   nav{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:14px 22px 20px;gap:4px;box-shadow:var(--shadow-lg)}
   nav.is-open{display:flex}
